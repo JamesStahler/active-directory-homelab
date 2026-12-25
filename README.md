@@ -127,3 +127,11 @@ Joined the Windows client workstation to the domain and validated domain authent
 - Security group management
 - Additional client workstations
 - Network segmentation
+
+---
+
+## Related portfolio projects
+
+- [Enterprise Network Security Lab](https://github.com/JamesStahler/enterprise-network-security-lab) — Cisco IOS, VLAN segmentation, ARP analysis, sticky MAC port security, and incident recovery.
+- [Cybersecurity & IT Project Collection](https://github.com/JamesStahler/soc-analyst-portfolio) — Windows security logs, Wireshark, Nmap, coursework, and an in-progress Python firewall simulator.
+- [Live portfolio](https://jamesstahler.github.io/cybersecurity-portfolio/) — technical projects, certifications, and professional background.
